@@ -1,0 +1,958 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+      name="viewport"
+    />
+    <title>Siswa – Ekstrakurikuler SMK Negeri 5 Telkom</title>
+    <link href="Media/logo.jpeg" rel="icon" />
+    <link href="assets/css/app.css" rel="stylesheet" />
+    <link href="assets/css/app-update.css" rel="stylesheet" />
+    <link href="assets/css/ui.css" rel="stylesheet" />
+    <!-- SERVER_DATA -->
+    <script defer="" src="assets/js/common.js"></script>
+    <script defer="" src="assets/js/siswa.js"></script>
+  </head>
+  <body data-role="siswa">
+    <noscript>Aktifkan JavaScript untuk menggunakan website ini.</noscript>
+    <a class="skip-link" href="#mainContent">Lewati ke konten</a>
+    <svg aria-hidden="true" height="0" style="position: absolute" width="0">
+      <defs>
+        <symbol
+          fill="none"
+          id="i-home"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-grid"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <rect height="7.5" rx="2.2" width="7.5" x="3" y="3"></rect>
+          <rect height="7.5" rx="2.2" width="7.5" x="13.5" y="3"></rect>
+          <rect height="7.5" rx="2.2" width="7.5" x="3" y="13.5"></rect>
+          <rect height="7.5" rx="2.2" width="7.5" x="13.5" y="13.5"></rect>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-calendar"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <rect height="16.5" rx="3.5" width="18" x="3" y="4.5"></rect>
+          <path d="M8 2.5v4M16 2.5v4M3 10h18"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-check"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="m8 12.5 2.7 2.7L16 9.5"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-book"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path d="M4 5a3 3 0 0 1 3-3h13v16H7a3 3 0 0 0-3 3z"></path>
+          <path d="M4 21a3 3 0 0 1 3-3h13M9 7h7"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-task"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <rect height="17" rx="3.5" width="14" x="5" y="4"></rect>
+          <path d="M9 3h6v3H9zM9 12h6M9 16h4"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-bell"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path d="M6 16v-5a6 6 0 0 1 12 0v5l1.6 2H4.4z"></path>
+          <path d="M10 21h4"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-megaphone"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-user"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-users"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <circle cx="9" cy="8" r="3.5"></circle>
+          <path d="M2.5 20c0-3.5 2.9-5.5 6.5-5.5s6.5 2 6.5 5.5"></path>
+          <circle cx="17.5" cy="9" r="2.5"></circle>
+          <path d="M17.5 14.5c2.6 0 4 1.7 4 4.5"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-camera"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M4 8h3l1.6-2.5h6.8L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"
+          ></path>
+          <circle cx="12" cy="13.5" r="3.6"></circle>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-upload"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M12 16V4M7 9l5-5 5 5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-download"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path d="M12 4v12M7 11l5 5 5-5M4 19h16"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-logout"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3M15 8l4 4-4 4M19 12H9"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-search"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="2"
+          viewbox="0 0 24 24"
+        >
+          <circle cx="11" cy="11" r="6.5"></circle>
+          <path d="m20 20-4-4"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-back"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2.2"
+          viewbox="0 0 24 24"
+        >
+          <path d="M15 5l-7 7 7 7"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-arrow"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewbox="0 0 24 24"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-x"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="2"
+          viewbox="0 0 24 24"
+        >
+          <path d="M6 6l12 12M18 6 6 18"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-plus"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="2"
+          viewbox="0 0 24 24"
+        >
+          <path d="M12 5v14M5 12h14"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-menu"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="2"
+          viewbox="0 0 24 24"
+        >
+          <path d="M4 7h16M4 12h16M4 17h10"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-clock"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 7v5l3 2"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-pin"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"
+          ></path>
+          <circle cx="12" cy="9.5" r="2.5"></circle>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-star"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-trophy"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a1 1 0 0 0-1 1c0 2.5 1.7 4 4 4M16 6h3.5a1 1 0 0 1 1 1c0 2.5-1.7 4-4 4M12 13v4M8.5 21h7M10 17h4"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-file"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"
+          ></path>
+          <path d="M14 3v5h5M9 13h6M9 17h4"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-video"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <rect height="13" rx="3.2" width="13" x="3" y="5.5"></rect>
+          <path d="m16 10 5-3v10l-5-3"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-link"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path
+            d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-edit"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-trash"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-chart"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <path d="M4 20V11M10 20V4M16 20v-7M22 20H2"></path>
+        </symbol>
+        <symbol fill="currentColor" id="i-spark" viewbox="0 0 24 24">
+          <path
+            d="M12 1c.6 5.6 1.9 7.9 4.5 9.3C18 11 20 11.4 23 12c-3 .6-5 1-6.5 1.7C13.9 15.1 12.6 17.4 12 23c-.6-5.6-1.9-7.9-4.5-9.3C6 13 4 12.6 1 12c3-.6 5-1 6.5-1.7C10.1 8.9 11.4 6.6 12 1z"
+          ></path>
+        </symbol>
+        <symbol
+          fill="none"
+          id="i-image"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewbox="0 0 24 24"
+        >
+          <rect height="16" rx="3.5" width="18" x="3" y="4"></rect>
+          <circle cx="9" cy="10" r="1.8"></circle>
+          <path d="m21 16-5-5-8 8"></path>
+        </symbol>
+      </defs>
+    </svg>
+    <div aria-hidden="true" class="bgfx">
+      <span class="b1"></span><span class="b2"></span><span class="b3"></span>
+    </div>
+    <div class="shell" id="shell">
+      <aside aria-label="Menu utama" class="side glass" id="side">
+        <a class="brand" href="siswa.php#siswa-dashboard">
+          <span class="brand-mark"
+            ><img
+              alt="Logo SMK Negeri 5 Telkom"
+              loading="lazy"
+              src="Media/logo.jpeg"
+          /></span>
+          <span class="brand-text"
+            ><b>SMK Negeri 5 Telkom</b
+            ><small>Manajemen Ekstrakurikuler</small></span
+          >
+        </a>
+        <nav aria-label="Menu utama" class="nav" id="nav"></nav>
+        <div class="side-foot">
+          <div class="me-card">
+            <div class="avatar" id="sideAvatar"></div>
+            <div>
+              <b id="sideName">Siswa</b><small id="sideRole">Siswa</small>
+            </div>
+          </div>
+          <a class="btn ghost block" href="index.php" id="logoutSiswa"
+            ><svg class="ico"><use href="#i-logout"></use></svg>Keluar</a
+          >
+        </div>
+      </aside>
+      <div class="scrim" id="scrim"></div>
+      <main class="main" id="mainContent" tabindex="-1">
+        <header class="top glass">
+          <button
+            aria-controls="side"
+            aria-expanded="false"
+            aria-label="Buka menu"
+            class="icon-btn only-mobile"
+            id="burger"
+          >
+            <svg class="ico"><use href="#i-menu"></use></svg>
+          </button>
+          <a
+            aria-label="Kembali"
+            class="icon-btn"
+            hidden=""
+            href="#siswa-ekskul"
+            id="backBtn"
+            ><svg class="ico"><use href="#i-back"></use></svg
+          ></a>
+          <div class="top-title">
+            <small id="crumb">Siswa</small>
+            <h1 id="pageTitle">Dashboard</h1>
+          </div>
+          <div class="top-actions">
+            <a
+              aria-label="Pengumuman"
+              class="icon-btn"
+              href="#materi-pengumuman"
+              id="bellBtn"
+              ><svg class="ico"><use href="#i-bell"></use></svg
+              ><i class="dot" hidden="" id="bellDot"></i
+            ></a>
+            <a
+              aria-label="Profil"
+              class="mini-avatar"
+              href="#siswa-profil"
+              id="topAvatar"
+            ></a>
+          </div>
+        </header>
+        <div class="pages">
+          <section class="page" id="siswa-dashboard">
+            <div class="banner glass">
+              <div
+                class="banner-photo"
+                data-icon="spark"
+                data-slot="banner-siswa"
+                data-tone="tech"
+              ></div>
+              <div class="banner-body">
+                <span class="pill light"
+                  >Tahun Ajaran <b id="tahunAjaran">2026/2027</b></span
+                >
+                <h2 id="sdGreeting">Halo!</h2>
+                <p>
+                  Temukan kegiatan yang cocok dengan minatmu, pantau jadwal,
+                  absensi, dan materi dari satu tempat.
+                </p>
+                <div class="row">
+                  <a class="btn" href="#siswa-ekskul"
+                    >Jelajahi Ekskul<svg class="ico">
+                      <use href="#i-arrow"></use></svg
+                  ></a>
+                  <a class="btn ghost-light" href="#siswa-jadwal"
+                    >Lihat Jadwal</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div aria-live="polite" id="sdRegistration"></div>
+            <div class="stats" id="sdStats"></div>
+            <div class="cols">
+              <section class="card glass">
+                <div class="card-head">
+                  <h3>Jadwal Terdekat</h3>
+                  <a class="link" href="#siswa-jadwal"
+                    >Semua<svg class="ico"><use href="#i-arrow"></use></svg
+                  ></a>
+                </div>
+                <div id="sdNext"></div>
+              </section>
+              <section class="card glass">
+                <div class="card-head">
+                  <h3>Pengumuman Terbaru</h3>
+                  <a class="link" href="#materi-pengumuman"
+                    >Lihat semua<svg class="ico">
+                      <use href="#i-arrow"></use></svg
+                  ></a>
+                </div>
+                <div id="sdNews"></div>
+              </section>
+            </div>
+          </section>
+          <section class="page" id="siswa-ekskul">
+            <div aria-live="polite" id="ekRegistration"></div>
+            <div class="pagehead">
+              <h2>Daftar Ekstrakurikuler</h2>
+              <p>
+                Cari dan pilih kegiatan yang sesuai dengan minat dan bakatmu.
+                Kamu hanya dapat memilih 1 ekstrakurikuler.
+              </p>
+            </div>
+            <div class="tools">
+              <label class="search glass"
+                ><svg class="ico"><use href="#i-search"></use></svg
+                ><input
+                  aria-label="Cari ekstrakurikuler..."
+                  autocomplete="off"
+                  id="ekQ"
+                  maxlength="191"
+                  name="ekQ"
+                  placeholder="Cari ekstrakurikuler..."
+                  type="search"
+              /></label>
+              <div class="chips" id="ekChips">
+                <button class="chip on" data-f="Semua">Semua</button>
+                <button class="chip" data-f="O2SN">O2SN</button>
+                <button class="chip" data-f="FLS3N">FLS3N</button>
+                <button class="chip" data-f="LKS">LKS SMK</button>
+              </div>
+            </div>
+            <div class="grid-cards" id="ekGrid"></div>
+          </section>
+          <section class="page" id="siswa-detail">
+            <div id="detailBody"></div>
+          </section>
+          <section class="page" id="siswa-daftar">
+            <div class="pagehead">
+              <h2>Pendaftaran Ekstrakurikuler</h2>
+              <p>
+                Lengkapi data berikut. Pembina akan memverifikasi pendaftaranmu.
+              </p>
+            </div>
+            <div class="cols wide-left">
+              <form
+                class="card glass form"
+                id="regEkForm"
+                method="post"
+                novalidate=""
+              >
+                <div class="field">
+                  <label for="fNama">Nama lengkap</label
+                  ><input
+                    aria-describedby="fNamaError"
+                    id="fNama"
+                    maxlength="191"
+                    name="nama"
+                    placeholder="Nama lengkap"
+                    type="text"
+                  /><span class="err" id="fNamaError">Nama wajib diisi.</span>
+                </div>
+                <div class="grid2">
+                  <div class="field">
+                    <label for="fKelas">Kelas</label>
+                    <select
+                      aria-describedby="fKelasError"
+                      id="fKelas"
+                      name="kelas"
+                    >
+                      <option value="">Pilih kelas</option>
+                      <option>X</option>
+                      <option>XI</option>
+                      <option>XII</option></select
+                    ><span class="err" id="fKelasError">Pilih kelas.</span>
+                  </div>
+                  <div class="field">
+                    <label for="fJurusan">Jurusan</label>
+                    <select
+                      aria-describedby="fJurusanError"
+                      id="fJurusan"
+                      name="jurusan"
+                    >
+                      <option value="">Pilih jurusan</option>
+                      <option>Rekayasa Perangkat Lunak</option>
+                      <option>Teknik Komputer &amp; Jaringan</option>
+                      <option>Teknik Jaringan Akses</option>
+                      <option>Multimedia</option></select
+                    ><span class="err" id="fJurusanError">Pilih jurusan.</span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="fEkskul">Ekstrakurikuler yang dipilih</label
+                  ><select
+                    aria-describedby="fEkskulError"
+                    id="fEkskul"
+                    name="ekskul_id"
+                  ></select
+                  ><span class="err" id="fEkskulError">Pilih ekskul.</span>
+                </div>
+                <div class="field">
+                  <label for="fHp">No. WhatsApp</label
+                  ><input
+                    aria-describedby="fHpError"
+                    id="fHp"
+                    maxlength="191"
+                    name="no_hp"
+                    placeholder="08xxxxxxxxxx"
+                    type="tel"
+                  /><span class="err" id="fHpError"
+                    >Masukkan nomor yang valid.</span
+                  >
+                </div>
+                <div class="field">
+                  <label for="fAlasan">Alasan bergabung</label
+                  ><textarea
+                    aria-describedby="fAlasanError"
+                    id="fAlasan"
+                    maxlength="5000"
+                    name="alasan"
+                    placeholder="Ceritakan singkat alasanmu..."
+                    rows="4"
+                  ></textarea
+                  ><span class="err" id="fAlasanError"
+                    >Minimal 10 karakter.</span
+                  >
+                </div>
+                <label class="check"
+                  ><input
+                    id="fSetuju"
+                    name="setuju_tata_tertib"
+                    type="checkbox"
+                  /><span
+                    >Saya bersedia mengikuti kegiatan dan tata tertib
+                    ekskul.</span
+                  ></label
+                >
+                <span class="err" id="fSetujuErr"
+                  >Centang persetujuan terlebih dahulu.</span
+                >
+                <button class="btn block" type="submit">
+                  Kirim Pendaftaran
+                </button>
+              </form>
+              <aside class="card glass" id="regSide"></aside>
+            </div>
+          </section>
+          <section class="page" id="siswa-jadwal">
+            <div class="pagehead">
+              <h2>Jadwal Kegiatan</h2>
+              <p>Jadwal latihan mingguan ekstrakurikuler.</p>
+            </div>
+            <div class="tools">
+              <div class="chips" id="jdDays"></div>
+              <div class="seg" id="jdScope">
+                <button class="on" data-s="saya">Ekskul saya</button
+                ><button data-s="semua">Semua</button>
+              </div>
+            </div>
+            <div class="list" id="jdList"></div>
+          </section>
+          <section class="page" id="siswa-absensi">
+            <div class="pagehead">
+              <h2>Absensi Saya</h2>
+              <p>
+                Catat kehadiranmu pada kegiatan ekstrakurikuler yang kamu ikuti.
+              </p>
+            </div>
+            <section class="ab-head glass" id="abHead"></section>
+            <div class="stats" id="abStats"></div>
+            <div class="cols">
+              <section class="card glass center-card">
+                <div
+                  class="card-head"
+                  style="justify-content: center; margin-bottom: 0"
+                >
+                  <h3>Kehadiran Terverifikasi</h3>
+                </div>
+                <div class="ring" id="abRing"></div>
+                <p class="muted" id="abNoteTxt" style="text-align: center"></p>
+              </section>
+              <form
+                class="card glass form"
+                id="abForm"
+                method="post"
+                novalidate=""
+              >
+                <h3>Absen hari ini</h3>
+                <p aria-live="polite" class="form-note" id="abHelp"></p>
+                <div class="field">
+                  <label for="abEkskul">Ekskul</label
+                  ><select id="abEkskul" name="ekskul_id"></select>
+                </div>
+                <div class="field">
+                  <label for="abStatus">Status</label
+                  ><select id="abStatus" name="status">
+                    <option>Hadir</option>
+                    <option>Izin</option>
+                    <option>Sakit</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="abNote">Catatan (opsional)</label
+                  ><input
+                    id="abNote"
+                    maxlength="191"
+                    name="catatan"
+                    placeholder="Contoh: latihan teknik dasar"
+                    type="text"
+                  />
+                </div>
+                <button class="btn block" type="submit">Kirim Absensi</button>
+              </form>
+            </div>
+          </section>
+          <section class="page" id="siswa-profil">
+            <div class="profile-head glass">
+              <div
+                class="cover"
+                data-icon="image"
+                data-slot="banner-profil-siswa"
+                data-tone="mind"
+              ></div>
+              <div class="profile-id">
+                <div
+                  class="avatar xl"
+                  data-icon="user"
+                  data-slot="avatar-siswa"
+                  data-tone="tech"
+                ></div>
+                <div>
+                  <h2 id="pfName">Siswa</h2>
+                  <p id="pfMeta">—</p>
+                </div>
+              </div>
+            </div>
+            <div class="cols">
+              <form
+                class="card glass form"
+                id="pfForm"
+                method="post"
+                novalidate=""
+              >
+                <h3>Data Diri</h3>
+                <div class="field">
+                  <label for="pfNama">Nama lengkap</label
+                  ><input
+                    aria-describedby="pfNamaError"
+                    id="pfNama"
+                    maxlength="191"
+                    name="nama"
+                    type="text"
+                  /><span class="err" id="pfNamaError">Nama wajib diisi.</span>
+                </div>
+                <div class="field">
+                  <label for="pfEmail">Email</label
+                  ><input
+                    aria-describedby="pfEmailError"
+                    id="pfEmail"
+                    maxlength="191"
+                    name="email"
+                    type="email"
+                  /><span class="err" id="pfEmailError"
+                    >Email tidak valid.</span
+                  >
+                </div>
+                <div class="grid2">
+                  <div class="field">
+                    <label for="pfKelas">Kelas</label
+                    ><select id="pfKelas" name="kelas">
+                      <option>X</option>
+                      <option>XI</option>
+                      <option>XII</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="pfHp">No. WhatsApp</label
+                    ><input
+                      id="pfHp"
+                      maxlength="191"
+                      name="no_hp"
+                      placeholder="08xxxxxxxxxx"
+                      type="tel"
+                    />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="pfJurusan">Jurusan</label
+                  ><select id="pfJurusan" name="jurusan">
+                    <option value="">Pilih jurusan</option>
+                    <option>Rekayasa Perangkat Lunak</option>
+                    <option>Teknik Komputer &amp; Jaringan</option>
+                    <option>Teknik Jaringan Akses</option>
+                    <option>Multimedia</option>
+                  </select>
+                </div>
+                <button class="btn block" type="submit">
+                  Simpan Perubahan
+                </button>
+              </form>
+              <section class="card glass">
+                <div class="card-head"><h3>Ekskul yang Diikuti</h3></div>
+                <div id="pfEkskul"></div>
+              </section>
+            </div>
+            <div class="cols">
+              <section class="card glass">
+                <h3>Foto profil</h3>
+                <form
+                  class="form"
+                  enctype="multipart/form-data"
+                  id="photoForm"
+                  method="post"
+                >
+                  <div class="field">
+                    <label for="profilePhoto">Pilih foto</label
+                    ><input
+                      accept="image/jpeg,image/png,image/webp"
+                      id="profilePhoto"
+                      name="foto"
+                      required=""
+                      type="file"
+                    />
+                  </div>
+                  <p class="form-note">JPG, PNG, atau WebP. Maksimal 5 MB.</p>
+                  <button class="btn" type="submit">Simpan foto</button>
+                </form>
+              </section>
+              <section class="card glass">
+                <h3>Ubah password</h3>
+                <form class="form" id="passwordForm" method="post">
+                  <div class="field">
+                    <label for="oldPass">Password lama</label
+                    ><input
+                      autocomplete="current-password"
+                      id="oldPass"
+                      name="password_lama"
+                      required=""
+                      type="password"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="newPass">Password baru</label
+                    ><input
+                      autocomplete="new-password"
+                      id="newPass"
+                      maxlength="72"
+                      minlength="8"
+                      name="password_baru"
+                      required=""
+                      type="password"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="confirmPass">Konfirmasi password baru</label
+                    ><input
+                      autocomplete="new-password"
+                      id="confirmPass"
+                      name="konfirmasi_password"
+                      required=""
+                      type="password"
+                    />
+                  </div>
+                  <button class="btn" type="submit">Ubah password</button>
+                </form>
+              </section>
+            </div>
+          </section>
+          <section class="page" id="materi-daftar">
+            <div class="pagehead">
+              <h2>Materi Pembelajaran</h2>
+              <p id="mtSub">
+                Modul, video, dan tautan belajar dari pembina ekskulmu.
+              </p>
+            </div>
+            <div class="tools">
+              <label class="search glass"
+                ><svg class="ico"><use href="#i-search"></use></svg
+                ><input
+                  aria-label="Cari materi..."
+                  autocomplete="off"
+                  id="mtQ"
+                  maxlength="191"
+                  name="mtQ"
+                  placeholder="Cari materi..."
+                  type="search"
+              /></label>
+              <div class="chips" hidden="" id="mtChips"></div>
+            </div>
+            <div class="grid-cards" id="mtGrid"></div>
+          </section>
+          <section class="page" id="materi-detail">
+            <div id="mtDetail"></div>
+          </section>
+          <section class="page" id="materi-tugas">
+            <div class="pagehead">
+              <h2>Tugas</h2>
+              <p>Kumpulkan tugas sebelum tenggat waktu.</p>
+            </div>
+            <div class="tools">
+              <div class="seg" id="tgTabs">
+                <button class="on" data-s="semua">Semua</button
+                ><button data-s="belum">Belum dikumpulkan</button
+                ><button data-s="selesai">Selesai</button>
+              </div>
+            </div>
+            <div class="list" id="tgList"></div>
+          </section>
+          <section class="page" id="materi-pengumuman">
+            <div class="pagehead">
+              <h2>Pengumuman</h2>
+              <p>Informasi terbaru seputar kegiatan ekstrakurikuler.</p>
+            </div>
+            <div class="list" id="pgList"></div>
+          </section>
+        </div>
+      </main>
+      <nav aria-label="Menu cepat" class="tabbar glass" id="tabbar"></nav>
+    </div>
+    <div class="modal" hidden="" id="modal">
+      <div aria-modal="true" class="modal-card glass-strong" role="dialog">
+        <button aria-label="Tutup" class="icon-btn modal-x" id="modalX">
+          <svg class="ico"><use href="#i-x"></use></svg>
+        </button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+    <input accept="image/*" hidden="" id="photoInput" type="file" />
+    <div aria-live="polite" class="toast" id="toast" role="status"></div>
+  </body>
+</html>

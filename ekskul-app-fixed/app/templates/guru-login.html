@@ -1,0 +1,84 @@
+﻿<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Masuk Pembina · SMKN 5 Telkom</title>
+    <link href="Media/logo.jpeg" rel="icon" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+
+    <!-- SERVER_DATA -->
+    <script defer="" src="assets/js/common.js"></script>
+    <script defer="" src="assets/js/public.js"></script>
+  </head>
+  <body>
+    <noscript>Aktifkan JavaScript untuk menggunakan website ini.</noscript>
+    <main class="auth">
+      <a class="back" href="index.php">← Kembali ke beranda</a>
+      <div class="auth-in">
+        <div class="brand">
+          <img
+            alt="Logo SMKN 5 Telkom"
+            class="auth-logo"
+            height="65"
+            loading="lazy"
+            src="Media/logo.jpeg"
+            width="65"
+          />
+          <p class="eyebrow">Ruang pembina</p>
+          <h2>Dampingi proses.<br />Tumbuhkan potensi.</h2>
+          <p>
+            Kelola anggota, verifikasi kehadiran, dan bagikan materi untuk ekskul yang Anda bina.
+          </p>
+        </div>
+        <form class="auth-card glass-light" id="guruLoginForm" method="post" novalidate="">
+          <h1>Masuk pembina</h1>
+          <p class="auth-intro">Gunakan akun pembina yang diberikan pengelola sekolah.</p>
+          <div class="field">
+            <label for="guruUser">Email / Username</label
+            ><input
+              aria-describedby="guruUserError"
+              autocomplete="username"
+              id="guruUser"
+              maxlength="191"
+              name="identitas"
+              placeholder="Email atau username pembina"
+              required=""
+              type="text"
+            /><span class="err" id="guruUserError">Email atau username wajib diisi.</span>
+          </div>
+          <div class="field">
+            <label for="guruPassword">Password</label>
+            <div class="password-wrap">
+              <input
+                aria-describedby="guruPasswordError"
+                autocomplete="current-password"
+                id="guruPassword"
+                name="password"
+                placeholder="Masukkan password"
+                required=""
+                type="password"
+              /><button
+                aria-label="Tampilkan password"
+                aria-pressed="false"
+                class="password-toggle"
+                id="toggleGuru"
+                type="button"
+              >
+                <svg aria-hidden="true" viewbox="0 0 24 24">
+                  <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <span class="err" id="guruPasswordError">Password wajib diisi.</span>
+          </div>
+          <button class="btn block" type="submit">Masuk pembina ↗</button>
+          <p class="form-feedback" hidden="" role="status" tabindex="-1"></p>
+          <p class="switch">Anda siswa? <a href="index.php#login">Masuk sebagai siswa</a></p>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+EKSKUL APP FIXED - INSTALASI PADA KOMPUTER SISWA
+
+1. Ekstrak seluruh ZIP ke C:\laragon\www sehingga ada folder ekskul-app-fixed.
+   Jangan menjalankan PHP langsung dari ZIP atau melalui file://.
+2. Nyalakan Apache dan MySQL di Laragon (PHP 8.1+, mysqli, mbstring, fileinfo).
+3. Sesuaikan config/database.php dengan koneksi MySQL komputer tujuan.
+4. Instalasi baru: buka http://localhost/ekskul-app-fixed/setup.php
+   Gunakan kode setup dari config/app.php dan buat akun pembina sendiri.
+   Wizard membuat tabel; tidak perlu import SQL untuk cara ini.
+5. Buka http://localhost/ekskul-app-fixed/ untuk mendaftar akun siswa.
+   Login pembina: http://localhost/ekskul-app-fixed/guru-login.php
+
+ALTERNATIF DATA DEMO:
+Import database/db_ekskul.sql ke database db_ekskul yang KOSONG.
+Login pembina: guru / password123. Siswa mendaftar sendiri.
+Jangan import ke database yang berisi data penting.
+
+PENTING:
+- ZIP kode aplikasi tidak menyertakan database MySQL yang sedang berjalan.
+  Akun komputer asal hanya ikut jika database diekspor dan diimpor juga.
+- Gunakan folder baru ini, jangan menimpa sebagian file versi lama.
+- upload_dir = storage relatif terhadap folder aplikasi, bukan komputer asal.
+- Login tidak memerlukan storage di luar folder publik.
+- Storage dilindungi oleh .htaccess; jangan menghapus file tersembunyi ini.
+- Tidak ada fallback ke folder temporary yang bisa hilang.
+- Untuk Nginx, blok akses HTTP ke storage, app, config, database, dan alat
+  pada konfigurasi server. Paket ini ditujukan untuk Apache Laragon/XAMPP.
+
+FITUR HAPUS EKSKUL DAN PENGUNDURAN DIRI
+
+Pembina menghapus ekskul:
+- Login pembina, buka menu Kelola Ekskul.
+- Klik Hapus pada ekskul binaan, lalu konfirmasi.
+- Seluruh data terkait ekskul pada semua tahun ajaran dihapus permanen.
+- Pembina hanya dapat menghapus ekskul yang dibinanya, bukan ekskul orang lain.
+
+Siswa pindah ekskul:
+- Login siswa, buka Dashboard.
+- Pada status pendaftaran yang sudah diterima, klik Ajukan Pengunduran Diri.
+- Isi alasan dan kirim. Selama menunggu, siswa tetap anggota dan belum bisa
+  mendaftar ekskul lain.
+- Pembina membuka menu Pendaftaran > Pengajuan Keluar > Setujui Keluar.
+- Siswa memuat ulang halaman lalu memilih ekskul lain dan mengajukan pendaftaran.
+- Pendaftaran baru tetap memerlukan persetujuan pembina ekskul tujuan.
+- Absensi/pengumpulan tugas dari pendaftaran lama tetap tersimpan di database.
+- Pembina dapat menolak pengunduran diri; siswa tetap anggota jika ditolak.
+- Siswa dapat membatalkan permohonan sebelum diproses pembina.

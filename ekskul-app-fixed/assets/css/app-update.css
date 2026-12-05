@@ -1,0 +1,276 @@
+/* =====================================================================
+   app-update.css — PERBAIKAN & PERCANTIK halaman siswa (siswa.html)
+   Dimuat SETELAH app.css (lihat siswa.html), jadi aturan di sini yang menang.
+   JANGAN hapus app.css lama; file ini hanya menambah/menimpa.
+
+   DAFTAR ISI
+   [1] Logo sekolah          [2] Foto kecil ekskul (pengganti ikon)
+   [3] Kartu ekskul berfoto  [4] Absensi (kartu atas)
+   [5] Profil: kartu "Ekskul yang Diikuti"
+   [6] Percantik umum (kaca, warna, animasi)   [7] Responsif HP
+   ===================================================================== */
+
+/* ===== [1] LOGO SEKOLAH (Media/logo.jpeg) ===== */
+.brand-mark {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #fff;
+  box-shadow: 0 8px 20px rgba(42, 121, 255, 0.28);
+}
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== [2] FOTO KECIL EKSKUL (menggantikan ikon di daftar) ===== */
+.thumb {
+  display: block;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: #dbe7ff;
+  background-size: cover;
+  background-position: center;
+  box-shadow:
+    0 6px 16px rgba(40, 76, 160, 0.2),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.85);
+}
+
+/* ===== [3] KARTU EKSKUL BERFOTO (tanpa ikon) ===== */
+.ecard-body {
+  padding: 16px;
+}
+.ecard .photo {
+  height: 160px;
+}
+.ecard .photo::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 45%;
+  background: linear-gradient(0deg, rgba(6, 35, 90, 0.4), transparent);
+  pointer-events: none;
+}
+.ecard .photo {
+  transition: transform 0.6s ease;
+}
+.ecard-top {
+  overflow: hidden;
+}
+@media (hover: hover) {
+  .ecard:hover .photo {
+    transform: scale(1.06);
+  }
+}
+.mcard .photo {
+  height: 140px;
+}
+
+/* ===== [4] ABSENSI: KARTU ATAS ===== */
+.ab-head {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  min-height: 150px;
+}
+.ab-head > .empty {
+  flex: 1;
+  padding: 28px;
+}
+.ab-photo {
+  flex: 0 0 38%;
+  max-width: 320px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.ab-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 55%, rgba(255, 255, 255, 0.55));
+}
+.ab-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  padding: 22px 24px;
+}
+.ab-info h3 {
+  font-size: clamp(20px, 2.6vw, 26px);
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  line-height: 1.15;
+}
+.ab-info p {
+  color: var(--muted);
+}
+.center-card .ring {
+  margin-top: 6px;
+}
+
+/* ===== [5] PROFIL: KARTU "EKSKUL YANG DIIKUTI" (sesuai contoh) ===== */
+.my-ekskul {
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #fff;
+  box-shadow: 0 10px 26px rgba(40, 76, 160, 0.14);
+}
+.my-photo {
+  position: relative;
+  height: 190px;
+  background-color: #d9e3f8;
+  background-size: cover;
+  background-position: center;
+}
+.my-photo::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 45%;
+  background: linear-gradient(0deg, rgba(6, 35, 90, 0.35), transparent);
+}
+.my-photo .tag {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 2;
+}
+.my-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 18px 18px;
+}
+.my-name {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+}
+.my-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+.my-meta span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.my-meta .ico {
+  width: 15px;
+  height: 15px;
+  color: var(--b1);
+}
+
+/* ===== [6] PERCANTIK UMUM ===== */
+body {
+  background: linear-gradient(180deg, #eaf1ff, #e4edff);
+}
+.pagehead h2 {
+  background: linear-gradient(100deg, #0b2a63, #3b5bff 70%, #7a4dff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.glass {
+  box-shadow:
+    0 14px 40px rgba(40, 76, 160, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+.side {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72), rgba(236, 244, 255, 0.6));
+}
+.nav a[aria-current="page"] {
+  position: relative;
+}
+.nav a[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 22%;
+  bottom: 22%;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--grad);
+}
+.stat {
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+@media (hover: hover) {
+  .stat:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(40, 76, 160, 0.2);
+  }
+}
+.banner {
+  min-height: 300px;
+}
+.banner-photo::after {
+  background: linear-gradient(
+    90deg,
+    rgba(6, 35, 90, 0.88),
+    rgba(24, 58, 150, 0.5) 60%,
+    rgba(6, 35, 90, 0.12)
+  );
+}
+.item {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* ===== [7] RESPONSIF HP ===== */
+@media (max-width: 899px) {
+  .ab-head {
+    flex-direction: column;
+  }
+  .ab-photo {
+    flex: none;
+    max-width: none;
+    height: 150px;
+  }
+  .ab-photo::after {
+    background: linear-gradient(180deg, transparent 55%, rgba(255, 255, 255, 0.55));
+  }
+  .ab-info {
+    padding: 18px;
+  }
+  .my-photo {
+    height: 170px;
+  }
+  .banner {
+    min-height: 250px;
+  }
+  .ecard .photo {
+    height: 120px;
+  }
+  .mcard .photo {
+    height: 110px;
+  }
+  .ecard-body {
+    padding: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .thumb {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+}

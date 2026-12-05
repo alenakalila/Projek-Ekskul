@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^\.">
+Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteRule ^(?:storage|config|app|database|alat)(?:/|$) - [F,L,NC]
